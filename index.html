@@ -3,30 +3,36 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- TÍTULO E META DESCRIÇÃO DO SITE -->
     <title>Web Visível — Visibilidade que gera negócios | Google Ads e Landing Pages</title>
     <meta name="description" content="Sua empresa visível no Google para quem realmente quer comprar. Criamos Landing Pages de alta performance e otimizamos sua presença digital para atrair mais clientes e gerar orçamentos todos os dias.">
-    <!-- Tailwind CSS -->
+    
+    <!-- TAILWIND CSS (Biblioteca para estilização visual) -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
             theme: {
                 extend: {
                     colors: {
-                        primary: '#0B1938',
-                        secondary: '#1D59F2',
-                        accent: '#FF8C00',
-                        accentHover: '#E07B00',
+                        primary: '#0B1938',       /* Azul Escuro Principal */
+                        secondary: '#1D59F2',     /* Azul Royal para Destaques */
+                        accent: '#FF8C00',        /* Laranja para Chamadas de Ação */
+                        accentHover: '#E07B00',   /* Laranja mais escuro ao passar o mouse */
                     }
                 }
             }
         }
     </script>
-    <!-- Font Awesome -->
+    
+    <!-- FONT AWESOME (Ícones visuais) -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- Google Fonts -->
+    
+    <!-- GOOGLE FONTS (Fonte Inter, moderna e limpa) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
     <style>
         body {
             font-family: 'Inter', sans-serif;
@@ -36,10 +42,13 @@
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased">
 
-    <!-- Header / Navbar -->
+    <!-- ==========================================
+         CABEÇALHO / MENU DE NAVEGAÇÃO
+         ========================================== -->
     <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-100">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-            <!-- Logo -->
+            
+            <!-- Logo da Web Visível -->
             <a href="#" class="flex items-center gap-3">
                 <div class="flex items-center gap-1.5 font-bold text-xl text-primary">
                     <span class="text-secondary text-2xl font-extrabold flex items-center">
@@ -52,16 +61,15 @@
                 </div>
             </a>
 
-            <!-- Menu Desktop -->
+            <!-- Menu de Links (Visível em Computador e Tablet) -->
             <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-600">
                 <a href="#como-funciona" class="hover:text-secondary transition-colors">Como Funciona</a>
                 <a href="#gestao-google" class="hover:text-secondary transition-colors">Gestor Google</a>
                 <a href="#servicos" class="hover:text-secondary transition-colors">Soluções</a>
-                <a href="#resultados" class="hover:text-secondary transition-colors">Resultados</a>
                 <a href="#faq" class="hover:text-secondary transition-colors">Dúvidas</a>
             </nav>
 
-            <!-- CTA -->
+            <!-- Botão de Ação do Cabeçalho (WhatsApp) -->
             <div class="hidden md:flex items-center gap-4">
                 <a href="https://wa.me/5500000000000?text=Olá! Gostaria de atrair mais clientes com a Web Visível" target="_blank" 
                    class="bg-accent hover:bg-accentHover text-white px-5 py-2.5 rounded-lg font-bold text-sm shadow-md shadow-accent/20 transition-all hover:-translate-y-0.5 flex items-center gap-2">
@@ -69,18 +77,17 @@
                 </a>
             </div>
 
-            <!-- Botão Mobile -->
+            <!-- Botão para Abrir Menu no Celular -->
             <button id="menu-toggle" class="md:hidden text-primary text-2xl focus:outline-none">
                 <i class="fa-solid fa-bars"></i>
             </button>
         </div>
 
-        <!-- Menu Mobile -->
+        <!-- Menu Mobile (Abre ao clicar no botão no celular) -->
         <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-100 px-4 py-4 space-y-3 font-semibold text-slate-700">
             <a href="#como-funciona" class="block py-2 hover:text-secondary">Como Funciona</a>
             <a href="#gestao-google" class="block py-2 hover:text-secondary">Gestor Google</a>
             <a href="#servicos" class="block py-2 hover:text-secondary">Soluções</a>
-            <a href="#resultados" class="block py-2 hover:text-secondary">Resultados</a>
             <a href="#faq" class="block py-2 hover:text-secondary">Dúvidas</a>
             <a href="https://wa.me/5500000000000?text=Olá! Gostaria de atrair mais clientes" target="_blank" 
                class="block text-center bg-accent text-white py-3 rounded-lg font-bold">
@@ -89,12 +96,14 @@
         </div>
     </header>
 
-    <!-- Hero Section -->
+    <!-- ==========================================
+         SEÇÃO HERO (Apresentação Principal do Site)
+         ========================================== -->
     <section class="relative overflow-hidden pt-12 pb-20 lg:pt-20 lg:pb-28 bg-gradient-to-b from-white via-slate-50/50 to-slate-100">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid lg:grid-cols-12 gap-12 items-center">
                 
-                <!-- Conteúdo -->
+                <!-- Coluna da Esquerda: Textos, Título e Botões de Chamada -->
                 <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
                     <span class="inline-flex items-center gap-1.5 bg-secondary/10 text-secondary text-xs font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-full">
                         <i class="fa-solid fa-bolt text-accent animate-pulse"></i> PRESENÇA DIGITAL QUE VENDE
@@ -106,7 +115,7 @@
                         Criamos Landing Pages de alta performance e otimizamos sua presença digital para atrair mais clientes e gerar orçamentos todos os dias.
                     </p>
 
-                    <!-- CTAs -->
+                    <!-- Botões de Ação (CTAs) -->
                     <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-2">
                         <a href="https://wa.me/5500000000000?text=Olá! Gostaria de fazer uma avaliação gratuita da minha presença no Google." target="_blank" 
                            class="bg-accent hover:bg-accentHover text-white text-base font-bold px-8 py-4 rounded-xl shadow-lg shadow-accent/25 transition-all hover:-translate-y-0.5 flex items-center justify-center gap-2">
@@ -117,19 +126,20 @@
                         </a>
                     </div>
 
-                    <!-- Trust Elements -->
+                    <!-- Selos de Confiança Rápidos -->
                     <div class="flex flex-wrap items-center justify-center lg:justify-start gap-6 pt-4 text-xs font-semibold text-slate-500">
-                        <span class="flex items-center gap-1.5"><i class="fa-solid fa-star text-amber-500 text-sm"></i> 4.9/5 no Google</span>
-                        <span class="flex items-center gap-1.5"><i class="fa-solid fa-circle-check text-emerald-500"></i> +350 Empresas Visíveis</span>
+                        <span class="flex items-center gap-1.5"><i class="fa-solid fa-star text-amber-500 text-sm"></i> Avaliação no Google</span>
+                        <span class="flex items-center gap-1.5"><i class="fa-solid fa-circle-check text-emerald-500"></i> Empresas Visíveis</span>
                         <span class="flex items-center gap-1.5"><i class="fa-solid fa-chart-line text-secondary"></i> Orçamentos Diários</span>
                     </div>
                 </div>
 
-                <!-- Ilustração Visual Mockup -->
+                <!-- Coluna da Direita: Ilustração de Resultados do Google -->
                 <div class="lg:col-span-5 relative">
                     <div class="absolute -inset-1 bg-gradient-to-r from-secondary to-accent rounded-2xl blur-xl opacity-20"></div>
                     <div class="relative bg-white border border-slate-100 rounded-2xl shadow-2xl p-4 sm:p-6">
-                        <!-- Google Search Mockup -->
+                        
+                        <!-- Simulação da Busca do Google -->
                         <div class="border border-slate-100 rounded-lg p-4 bg-slate-50 space-y-3 shadow-inner">
                             <div class="flex items-center gap-2 pb-2 border-b border-slate-200">
                                 <span class="text-primary font-bold text-sm">Google</span>
@@ -137,7 +147,8 @@
                                     <i class="fa-solid fa-magnifying-glass text-[10px]"></i> onde comprar meu produto...
                                 </div>
                             </div>
-                            <!-- Ad Item -->
+                            
+                            <!-- Resultado de Anúncio Patrocinado -->
                             <div class="bg-white p-3.5 rounded-lg border border-secondary/20 shadow-sm relative">
                                 <span class="absolute top-2 right-3 text-[10px] font-bold text-slate-400 bg-slate-100 px-1.5 py-0.5 rounded uppercase">Patrocinado #1</span>
                                 <div class="text-xs text-slate-500 font-medium">www.suaempresa.com.br</div>
@@ -149,7 +160,8 @@
                                 </div>
                             </div>
                         </div>
-                        <!-- Analytics Card Overlay -->
+                        
+                        <!-- Painel com Métricas de Sucesso -->
                         <div class="mt-4 grid grid-cols-2 gap-3">
                             <div class="bg-slate-50 p-3 rounded-xl border border-slate-100">
                                 <div class="text-slate-400 text-[10px] font-bold uppercase tracking-wider">Novo Orçamento</div>
@@ -169,32 +181,14 @@
         </div>
     </section>
 
-    <!-- Parceiros / Tecnologias -->
-    <section class="py-10 bg-white border-y border-slate-100">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <p class="text-center text-xs font-bold text-slate-400 uppercase tracking-widest mb-6">Trabalhamos com os maiores padrões do mercado</p>
-            <div class="flex flex-wrap justify-center items-center gap-8 md:gap-16 opacity-75 grayscale hover:grayscale-0 transition-all">
-                <div class="flex items-center gap-2 font-bold text-slate-600 text-sm md:text-base">
-                    <i class="fa-brands fa-google text-lg text-blue-500"></i> Google Partner
-                </div>
-                <div class="flex items-center gap-2 font-bold text-slate-600 text-sm md:text-base">
-                    <i class="fa-brands fa-meta text-lg text-blue-600"></i> Meta Business Partner
-                </div>
-                <div class="flex items-center gap-2 font-bold text-slate-600 text-sm md:text-base">
-                    <i class="fa-solid fa-bolt text-lg text-amber-500"></i> RD Station
-                </div>
-                <div class="flex items-center gap-2 font-bold text-slate-600 text-sm md:text-base">
-                    <i class="fa-solid fa-magnifying-glass text-lg text-emerald-500"></i> SEO Certified
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Seção Benefícios Gestor do Perfil Google (Nova Seção Solicitada) -->
+    <!-- ==========================================
+         SEÇÃO: BENEFÍCIOS GESTOR DO PERFIL GOOGLE
+         ========================================== -->
     <section id="gestao-google" class="py-20 bg-gradient-to-b from-white to-slate-50 relative overflow-hidden">
         <div class="absolute right-0 top-1/4 w-96 h-96 bg-secondary/5 rounded-full blur-3xl"></div>
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             
+            <!-- Título e Subtítulo da Seção -->
             <div class="text-center max-w-3xl mx-auto mb-14 space-y-3">
                 <span class="inline-flex items-center gap-1.5 bg-amber-500/10 text-amber-600 text-xs font-bold uppercase tracking-widest px-3.5 py-1.5 rounded-full">
                     <i class="fa-solid fa-crown"></i> Perfil da Empresa no Google
@@ -203,13 +197,14 @@
                     Por que você precisa ser o <span class="text-secondary">Gestor do Perfil da sua Empresa</span> no Google?
                 </h2>
                 <p class="text-slate-600 max-w-2xl mx-auto">
-                    Ter o controle oficial da sua ficha no Google vai muito além de aparecer no mapa. Veja os superpoderes e benefícios que você ganha ao profissionalizar sua gestão:
+                    Ter o controle oficial da sua ficha no Google vai muito além de aparecer no mapa. Veja os benefícios que você ganha ao profissionalizar sua gestão:
                 </p>
             </div>
 
-            <!-- Grid de Benefícios -->
+            <!-- Grade com os 5 Benefícios -->
             <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- Benefício 1 -->
+                
+                <!-- Benefício 1: Link direto -->
                 <div class="bg-white p-7 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition-all hover:border-secondary/20 flex flex-col justify-between">
                     <div>
                         <div class="w-12 h-12 bg-blue-50 text-secondary rounded-xl flex items-center justify-center text-xl mb-5">
@@ -225,7 +220,7 @@
                     </div>
                 </div>
 
-                <!-- Benefício 2 -->
+                <!-- Benefício 2: Proteção de dados -->
                 <div class="bg-white p-7 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition-all hover:border-secondary/20 flex flex-col justify-between">
                     <div>
                         <div class="w-12 h-12 bg-red-50 text-red-600 rounded-xl flex items-center justify-center text-xl mb-5">
@@ -241,7 +236,7 @@
                     </div>
                 </div>
 
-                <!-- Benefício 3 -->
+                <!-- Benefício 3: Controle das fotos -->
                 <div class="bg-white p-7 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition-all hover:border-secondary/20 flex flex-col justify-between">
                     <div>
                         <div class="w-12 h-12 bg-amber-50 text-amber-600 rounded-xl flex items-center justify-center text-xl mb-5">
@@ -253,11 +248,11 @@
                         </p>
                     </div>
                     <div class="mt-4 pt-4 border-t border-slate-100 text-xs font-semibold text-amber-600 flex items-center gap-1">
-                        <i class="fa-solid fa-image"></i> Identidade e primeira impressão impecáveis
+                        <i class="fa-solid fa-image"></i> Identidade e primeira impressão alinhadas
                     </div>
                 </div>
 
-                <!-- Benefício 4 -->
+                <!-- Benefício 4: Números reais -->
                 <div class="bg-white p-7 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition-all hover:border-secondary/20 flex flex-col justify-between">
                     <div>
                         <div class="w-12 h-12 bg-emerald-50 text-emerald-600 rounded-xl flex items-center justify-center text-xl mb-5">
@@ -269,11 +264,11 @@
                         </p>
                     </div>
                     <div class="mt-4 pt-4 border-t border-slate-100 text-xs font-semibold text-emerald-600 flex items-center gap-1">
-                        <i class="fa-solid fa-eye"></i> Métricas precisas de alcance e conversão
+                        <i class="fa-solid fa-eye"></i> Métricas precisas de alcance e cliques
                     </div>
                 </div>
 
-                <!-- Benefício 5 -->
+                <!-- Benefício 5: Avisos e novidades -->
                 <div class="bg-white p-7 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition-all hover:border-secondary/20 flex flex-col justify-between">
                     <div>
                         <div class="w-12 h-12 bg-purple-50 text-purple-600 rounded-xl flex items-center justify-center text-xl mb-5">
@@ -289,12 +284,12 @@
                     </div>
                 </div>
 
-                <!-- CTA Interno -->
+                <!-- Caixa CTA interna da seção -->
                 <div class="bg-gradient-to-br from-primary to-slate-900 text-white p-7 rounded-2xl border border-slate-800 shadow-lg flex flex-col justify-between">
                     <div>
                         <h3 class="text-lg font-extrabold text-white mb-2">Quer assumir o controle do seu perfil no Google?</h3>
                         <p class="text-slate-300 text-xs leading-relaxed">
-                            Nós da Web Visível configuramos, reivindicamos e otimizamos todo o seu perfil para você aproveitar 100% desses benefícios.
+                            Nós da Web Visível configuramos, reivindicamos e otimizamos o seu perfil para você aproveitar esses benefícios.
                         </p>
                     </div>
                     <div class="mt-6">
@@ -308,67 +303,76 @@
         </div>
     </section>
 
-    <!-- Seção Como Funciona -->
+    <!-- ==========================================
+         SEÇÃO: COMO FUNCIONA
+         ========================================== -->
     <section id="como-funciona" class="py-20 bg-slate-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Título da Seção -->
             <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
                 <span class="text-secondary text-xs font-bold uppercase tracking-widest bg-secondary/10 px-3.5 py-1.5 rounded-full">Como te ajudamos</span>
                 <h2 class="text-3xl sm:text-4xl font-extrabold text-primary">A engrenagem que coloca clientes na sua porta</h2>
-                <p class="text-slate-600">Unimos tráfego intencional e páginas de alta conversão para transformar buscas em dinheiro.</p>
+                <p class="text-slate-600">Unimos tráfego intencional e páginas de alta conversão para transformar buscas em resultados comerciais.</p>
             </div>
 
+            <!-- Etapas do Processo -->
             <div class="grid md:grid-cols-3 gap-8">
-                <!-- Passo 1 -->
+                <!-- Passo 1: Visibilidade -->
                 <div class="bg-white p-8 rounded-2xl border border-slate-100 shadow-sm relative hover:shadow-md transition-shadow">
                     <div class="w-12 h-12 bg-secondary/10 text-secondary rounded-xl flex items-center justify-center text-xl font-bold mb-6">
                         01
                     </div>
                     <h3 class="text-xl font-bold text-primary mb-2">Visibilidade no Google</h3>
                     <p class="text-slate-600 text-sm leading-relaxed">
-                        Colocamos sua marca no topo do Google Ads e Google Meu Negócio exatamente quando seu cliente pesquisa pelo que você vende.
+                        Colocamos sua marca no Google Ads e no Google Meu Negócio no momento exato em que seu cliente pesquisa pelo que você vende.
                     </p>
                 </div>
 
-                <!-- Passo 2 -->
+                <!-- Passo 2: Landing Pages -->
                 <div class="bg-white p-8 rounded-2xl border border-slate-100 shadow-sm relative hover:shadow-md transition-shadow">
                     <div class="w-12 h-12 bg-accent/10 text-accent rounded-xl flex items-center justify-center text-xl font-bold mb-6">
                         02
                     </div>
                     <h3 class="text-xl font-bold text-primary mb-2">Landing Pages de Alta Conversão</h3>
                     <p class="text-slate-600 text-sm leading-relaxed">
-                        Páginas ultra velozes, persuasivas e focadas em conversão imediata, preparadas para receber o visitante e fazê-lo clicar.
+                        Páginas rápidas, persuasivas e focadas em conversão imediata, preparadas para receber o visitante e facilitar o contato.
                     </p>
                 </div>
 
-                <!-- Passo 3 -->
+                <!-- Passo 3: Geração de Contatos -->
                 <div class="bg-white p-8 rounded-2xl border border-slate-100 shadow-sm relative hover:shadow-md transition-shadow">
                     <div class="w-12 h-12 bg-emerald-50 text-emerald-600 rounded-xl flex items-center justify-center text-xl font-bold mb-6">
                         03
                     </div>
                     <h3 class="text-xl font-bold text-primary mb-2">Orçamentos Todos os Dias</h3>
                     <p class="text-slate-600 text-sm leading-relaxed">
-                        O lead chega qualificado no seu WhatsApp ou CRM, pronto para receber sua proposta comercial e fechar negócio.
+                        O contato chega qualificado no seu WhatsApp ou e-mail, pronto para receber sua proposta comercial e fechar negócio.
                     </p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Seção Serviços -->
+    <!-- ==========================================
+         SEÇÃO: SOLUÇÕES E SERVIÇOS
+         ========================================== -->
     <section id="servicos" class="py-20 bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Lado Esquerdo: Descrição das Soluções -->
                 <div class="lg:col-span-5 space-y-6">
                     <span class="text-accent text-xs font-bold uppercase tracking-widest bg-accent/10 px-3.5 py-1.5 rounded-full">Nossas Soluções</span>
                     <h2 class="text-3xl sm:text-4xl font-extrabold text-primary leading-tight">Soluções completas para gerar leads qualificados</h2>
                     <p class="text-slate-600 leading-relaxed">
-                        Não criamos apenas sites ou anúncios soltos. Estruturamos uma máquina de vendas digital focada no retorno sobre o seu investimento.
+                        Não criamos apenas sites ou anúncios soltos. Estruturamos uma estratégia digital focada em trazer retorno sobre o seu investimento.
                     </p>
                     <ul class="space-y-3 font-semibold text-slate-700">
-                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-emerald-500"></i> Landing Pages 100% Otimizadas</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-emerald-500"></i> Landing Pages Otimizadas para Vendas</li>
                         <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-emerald-500"></i> Campanhas de Google Ads (Pesquisa e Performance)</li>
                         <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-emerald-500"></i> SEO & Google Meu Negócio (Busca Local)</li>
-                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-emerald-500"></i> Copywriting de Alta Persuasão</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-emerald-500"></i> Textos Persuasivos Focados em Conversão</li>
                     </ul>
                     <div class="pt-2">
                         <a href="https://wa.me/5500000000000?text=Quero um diagnóstico das minhas vendas no Google" target="_blank" 
@@ -378,17 +382,19 @@
                     </div>
                 </div>
 
+                <!-- Lado Direito: Cards com Detalhamento dos Serviços -->
                 <div class="lg:col-span-7 grid sm:grid-cols-2 gap-6">
-                    <!-- Card 1 -->
+                    
+                    <!-- Serviço 1: Landing Pages -->
                     <div class="bg-slate-50 p-6 rounded-2xl border border-slate-100 hover:border-secondary/20 transition-all">
                         <div class="w-10 h-10 bg-secondary/10 text-secondary rounded-lg flex items-center justify-center text-lg mb-4">
                             <i class="fa-solid fa-laptop-code"></i>
                         </div>
                         <h3 class="font-bold text-lg text-primary mb-2">Landing Pages de Alta Performance</h3>
-                        <p class="text-slate-500 text-xs leading-relaxed">Páginas que carregam em menos de 2 segundos, otimizadas para celulares e focadas unicamente em cliques de contato.</p>
+                        <p class="text-slate-500 text-xs leading-relaxed">Páginas de rápido carregamento, otimizadas para celulares e focadas unicamente em cliques de contato.</p>
                     </div>
 
-                    <!-- Card 2 -->
+                    <!-- Serviço 2: Google Ads -->
                     <div class="bg-slate-50 p-6 rounded-2xl border border-slate-100 hover:border-secondary/20 transition-all">
                         <div class="w-10 h-10 bg-orange-50 text-accent rounded-lg flex items-center justify-center text-lg mb-4">
                             <i class="fa-brands fa-google"></i>
@@ -397,85 +403,31 @@
                         <p class="text-slate-500 text-xs leading-relaxed">Apareça nas primeiras posições quando clientes buscarem por seus serviços ou produtos exatos.</p>
                     </div>
 
-                    <!-- Card 3 -->
+                    <!-- Serviço 3: Google Meu Negócio -->
                     <div class="bg-slate-50 p-6 rounded-2xl border border-slate-100 hover:border-secondary/20 transition-all">
                         <div class="w-10 h-10 bg-indigo-50 text-indigo-600 rounded-lg flex items-center justify-center text-lg mb-4">
                             <i class="fa-solid fa-map-location-dot"></i>
                         </div>
                         <h3 class="font-bold text-lg text-primary mb-2">Google Meu Negócio & SEO</h3>
-                        <p class="text-slate-500 text-xs leading-relaxed">Domine as buscas locais na sua cidade e região, atraindo clientes sem pagar por clique.</p>
+                        <p class="text-slate-500 text-xs leading-relaxed">Atraia buscas locais na sua cidade e região, facilitando rotas e chamadas diretas.</p>
                     </div>
 
-                    <!-- Card 4 -->
+                    <!-- Serviço 4: Otimização CRO -->
                     <div class="bg-slate-50 p-6 rounded-2xl border border-slate-100 hover:border-secondary/20 transition-all">
                         <div class="w-10 h-10 bg-emerald-50 text-emerald-600 rounded-lg flex items-center justify-center text-lg mb-4">
                             <i class="fa-solid fa-chart-line"></i>
                         </div>
                         <h3 class="font-bold text-lg text-primary mb-2">Otimização de Conversão (CRO)</h3>
-                        <p class="text-slate-500 text-xs leading-relaxed">Análise de dados contínua para reduzir o custo por lead e aumentar o volume de orçamentos.</p>
+                        <p class="text-slate-500 text-xs leading-relaxed">Melhoria contínua das páginas para reduzir o custo por contato e aumentar o volume de propostas.</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Seção Prova Social / Resultados -->
-    <section id="resultados" class="py-20 bg-primary text-white relative overflow-hidden">
-        <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(29,89,242,0.15),transparent_50%)]"></div>
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
-                <span class="text-accent text-xs font-bold uppercase tracking-widest bg-accent/20 px-3.5 py-1.5 rounded-full">Resultados Reais</span>
-                <h2 class="text-3xl sm:text-4xl font-extrabold">O que nossos clientes dizem</h2>
-                <p class="text-slate-300">Empresas que saíram da invisibilidade e hoje vendem todos os dias pelo Google.</p>
-            </div>
-
-            <div class="grid md:grid-cols-3 gap-8">
-                <!-- Depoimento 1 -->
-                <div class="bg-white/5 backdrop-blur-sm border border-white/10 p-8 rounded-2xl space-y-4">
-                    <div class="flex text-amber-400 gap-1 text-sm">
-                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-                    </div>
-                    <p class="text-slate-300 text-sm italic leading-relaxed">
-                        "Antes a gente dependia de indicação. Depois que a Web Visível criou nossa Landing Page e colocou no Google, o telefone não para de tocar com pedidos de orçamento."
-                    </p>
-                    <div>
-                        <div class="font-bold text-white text-sm">Ricardo Mendes</div>
-                        <div class="text-slate-400 text-xs">Mendes Climatização & Serviços</div>
-                    </div>
-                </div>
-
-                <!-- Depoimento 2 -->
-                <div class="bg-white/5 backdrop-blur-sm border border-white/10 p-8 rounded-2xl space-y-4">
-                    <div class="flex text-amber-400 gap-1 text-sm">
-                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-                    </div>
-                    <p class="text-slate-300 text-sm italic leading-relaxed">
-                        "Investimento que se pagou no primeiro mês. O atendimento é rápido e os leads chegam direto no WhatsApp da nossa equipe de vendas."
-                    </p>
-                    <div>
-                        <div class="font-bold text-white text-sm">Dra. Camila Soares</div>
-                        <div class="text-slate-400 text-xs">Clínica OdontoSorriso</div>
-                    </div>
-                </div>
-
-                <!-- Depoimento 3 -->
-                <div class="bg-white/5 backdrop-blur-sm border border-white/10 p-8 rounded-2xl space-y-4">
-                    <div class="flex text-amber-400 gap-1 text-sm">
-                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-                    </div>
-                    <p class="text-slate-300 text-sm italic leading-relaxed">
-                        "Excelente trabalho. Nosso custo por lead caiu pela metade e as vendas aumentaram significativamente. Recomendo muito!"
-                    </p>
-                    <div>
-                        <div class="font-bold text-white text-sm">Arthur Santos</div>
-                        <div class="text-slate-400 text-xs">Santos Advocacia Empresarial</div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- FAQ -->
+    <!-- ==========================================
+         SEÇÃO: PERGUNTAS FREQUENTES (FAQ)
+         ========================================== -->
     <section id="faq" class="py-20 bg-slate-50">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-12 space-y-3">
@@ -483,6 +435,7 @@
                 <h2 class="text-3xl font-extrabold text-primary">Dúvidas comuns sobre o serviço</h2>
             </div>
 
+            <!-- Sanfonas de Perguntas (Acordeon) -->
             <div class="space-y-4">
                 <details class="bg-white border border-slate-200 rounded-xl p-5 group cursor-pointer">
                     <summary class="font-bold text-primary list-none flex justify-between items-center">
@@ -500,7 +453,7 @@
                         <span class="group-open:rotate-180 transition-transform"><i class="fa-solid fa-chevron-down"></i></span>
                     </summary>
                     <p class="text-slate-600 text-sm mt-3 leading-relaxed">
-                        Assim que a Landing Page vai ao ar e as campanhas do Google Ads são ativadas (geralmente de 7 a 15 dias úteis de setup), os primeiros contatos e pedidos de orçamento costumam chegar já nas primeiras 24 a 48 horas de anúncios ativos.
+                        Assim que a Landing Page vai ao ar e as campanhas do Google Ads são ativadas (geralmente de 7 a 15 dias úteis de setup), os primeiros contatos e pedidos de orçamento costumam chegar já nos primeiros dias de anúncios ativos.
                     </p>
                 </details>
 
@@ -510,14 +463,16 @@
                         <span class="group-open:rotate-180 transition-transform"><i class="fa-solid fa-chevron-down"></i></span>
                     </summary>
                     <p class="text-slate-600 text-sm mt-3 leading-relaxed">
-                        Não! Nós criamos toda a estrutura do zero, incluindo hospedagem, domínio, design, programação e integrações necessárias.
+                        Não! Nós criamos toda a estrutura necessária do zero, incluindo hospedagem, domínio, design, programação e integrações.
                     </p>
                 </details>
             </div>
         </div>
     </section>
 
-    <!-- Seção CTA Final -->
+    <!-- ==========================================
+         SEÇÃO: CHAMADA PARA AÇÃO FINAL (CTA)
+         ========================================== -->
     <section class="py-16 bg-gradient-to-r from-primary to-slate-900 text-white text-center relative overflow-hidden">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 space-y-6">
             <h2 class="text-3xl sm:text-4xl font-extrabold leading-tight">
@@ -535,10 +490,14 @@
         </div>
     </section>
 
-    <!-- Footer -->
+    <!-- ==========================================
+         RODAPÉ (Footer)
+         ========================================== -->
     <footer class="bg-primary border-t border-white/5 py-12 text-slate-400 text-sm">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid md:grid-cols-4 gap-8 mb-8">
+                
+                <!-- Informações Sobre a Empresa -->
                 <div class="space-y-4">
                     <div class="flex items-center gap-1.5 font-bold text-white text-lg">
                         <i class="fa-solid fa-chart-line text-accent"></i> Web Visível
@@ -547,16 +506,19 @@
                         Sua empresa visível no Google para quem realmente quer comprar. Criamos Landing Pages de alta performance e tráfego pago focado em orçamentos diários.
                     </p>
                 </div>
+
+                <!-- Links de Navegação Rápidos -->
                 <div>
                     <h4 class="font-bold text-white mb-3">Links Rápidos</h4>
                     <ul class="space-y-2 text-xs">
                         <li><a href="#como-funciona" class="hover:text-accent">Como Funciona</a></li>
                         <li><a href="#gestao-google" class="hover:text-accent">Gestor Google</a></li>
                         <li><a href="#servicos" class="hover:text-accent">Serviços</a></li>
-                        <li><a href="#resultados" class="hover:text-accent">Resultados</a></li>
                         <li><a href="#faq" class="hover:text-accent">Dúvidas Frequentes</a></li>
                     </ul>
                 </div>
+
+                <!-- Dados de Contato -->
                 <div>
                     <h4 class="font-bold text-white mb-3">Contato</h4>
                     <ul class="space-y-2 text-xs">
@@ -565,13 +527,17 @@
                         <li><i class="fa-solid fa-location-dot mr-1.5 text-accent"></i> Atendimento em todo o Brasil</li>
                     </ul>
                 </div>
+
+                <!-- Selo de Especialidade -->
                 <div>
-                    <h4 class="font-bold text-white mb-3">Parceiro Certificado</h4>
+                    <h4 class="font-bold text-white mb-3">Especialização</h4>
                     <span class="inline-block bg-white/5 border border-white/10 rounded px-3 py-1.5 text-[10px] font-bold text-amber-400 uppercase tracking-wider">
-                        <i class="fa-brands fa-google mr-1"></i> Google Ads Certified Partner
+                        <i class="fa-brands fa-google mr-1"></i> Especialistas em Google Ads
                     </span>
                 </div>
             </div>
+
+            <!-- Direitos Autorais e Políticas -->
             <div class="border-t border-white/5 pt-8 text-center text-xs text-slate-500 flex flex-col sm:flex-row justify-between items-center gap-4">
                 <p>&copy; 2026 Web Visível — Visibilidade que gera negócios. Todos os direitos reservados.</p>
                 <div class="flex gap-4">
@@ -582,7 +548,9 @@
         </div>
     </footer>
 
-    <!-- Script Menu Mobile -->
+    <!-- ==========================================
+         SCRIPT JAVASCRIPT (Menu Responsivo para Celular)
+         ========================================== -->
     <script>
         const btn = document.getElementById('menu-toggle');
         const menu = document.getElementById('mobile-menu');
