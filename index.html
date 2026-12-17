@@ -8,7 +8,7 @@
     <title>Web Visível — Visibilidade que gera negócios | Google Ads e Landing Pages</title>
     <meta name="description" content="Sua empresa visível no Google para quem realmente quer comprar. Criamos Landing Pages de alta performance e otimizamos sua presença digital para atrair mais clientes e gerar orçamentos todos os dias.">
     
-    <!-- TAILWIND CSS (Biblioteca para estilização visual) -->
+    <!-- TAILWIND CSS (Biblioteca para estilização visual rápida e responsiva) -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -25,10 +25,10 @@
         }
     </script>
     
-    <!-- FONT AWESOME (Ícones visuais) -->
+    <!-- FONT AWESOME (Biblioteca de ícones visuais) -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
-    <!-- GOOGLE FONTS (Fonte Inter, moderna e limpa) -->
+    <!-- GOOGLE FONTS (Fonte Inter, moderna, profissional e legível) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -64,6 +64,7 @@
             <!-- Menu de Links (Visível em Computador e Tablet) -->
             <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-600">
                 <a href="#como-funciona" class="hover:text-secondary transition-colors">Como Funciona</a>
+                <a href="#landing-page" class="hover:text-secondary transition-colors">Landing Page</a>
                 <a href="#gestao-google" class="hover:text-secondary transition-colors">Gestor Google</a>
                 <a href="#servicos" class="hover:text-secondary transition-colors">Soluções</a>
                 <a href="#faq" class="hover:text-secondary transition-colors">Dúvidas</a>
@@ -77,8 +78,8 @@
                 </a>
             </div>
 
-            <!-- Botão para Abrir Menu no Celular -->
-            <button id="menu-toggle" class="md:hidden text-primary text-2xl focus:outline-none">
+            <!-- Botão de Menu para Celular (Hambúrguer) -->
+            <button id="menu-toggle" class="md:hidden text-primary text-2xl focus:outline-none p-2">
                 <i class="fa-solid fa-bars"></i>
             </button>
         </div>
@@ -86,6 +87,7 @@
         <!-- Menu Mobile (Abre ao clicar no botão no celular) -->
         <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-100 px-4 py-4 space-y-3 font-semibold text-slate-700">
             <a href="#como-funciona" class="block py-2 hover:text-secondary">Como Funciona</a>
+            <a href="#landing-page" class="block py-2 hover:text-secondary">Landing Page</a>
             <a href="#gestao-google" class="block py-2 hover:text-secondary">Gestor Google</a>
             <a href="#servicos" class="block py-2 hover:text-secondary">Soluções</a>
             <a href="#faq" class="block py-2 hover:text-secondary">Dúvidas</a>
@@ -103,7 +105,7 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid lg:grid-cols-12 gap-12 items-center">
                 
-                <!-- Coluna da Esquerda: Textos, Título e Botões de Chamada -->
+                <!-- Coluna da Esquerda: Textos e Título -->
                 <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
                     <span class="inline-flex items-center gap-1.5 bg-secondary/10 text-secondary text-xs font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-full">
                         <i class="fa-solid fa-bolt text-accent animate-pulse"></i> PRESENÇA DIGITAL QUE VENDE
@@ -114,17 +116,6 @@
                     <p class="text-lg sm:text-xl text-slate-600 font-normal leading-relaxed max-w-2xl mx-auto lg:mx-0">
                         Criamos Landing Pages de alta performance e otimizamos sua presença digital para atrair mais clientes e gerar orçamentos todos os dias.
                     </p>
-
-                    <!-- Botões de Ação (CTAs) -->
-                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-2">
-                        <a href="https://wa.me/5500000000000?text=Olá! Gostaria de fazer uma avaliação gratuita da minha presença no Google." target="_blank" 
-                           class="bg-accent hover:bg-accentHover text-white text-base font-bold px-8 py-4 rounded-xl shadow-lg shadow-accent/25 transition-all hover:-translate-y-0.5 flex items-center justify-center gap-2">
-                            Falar com Especialista <i class="fa-solid fa-arrow-right"></i>
-                        </a>
-                        <a href="#gestao-google" class="bg-white hover:bg-slate-50 text-primary border border-slate-200 text-base font-bold px-8 py-4 rounded-xl transition-all hover:border-slate-300 flex items-center justify-center gap-2">
-                            Ver Benefícios Google
-                        </a>
-                    </div>
 
                     <!-- Selos de Confiança Rápidos -->
                     <div class="flex flex-wrap items-center justify-center lg:justify-start gap-6 pt-4 text-xs font-semibold text-slate-500">
@@ -172,6 +163,128 @@
                                 <div class="text-slate-400 text-[10px] font-bold uppercase tracking-wider">Cliques no Google</div>
                                 <div class="text-secondary font-bold text-base mt-1">+245%</div>
                                 <div class="text-[10px] text-slate-500">Tráfego de Compradores</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         SEÇÃO: LANDING PAGE (Criação de Landing Page)
+         ========================================== -->
+    <section id="landing-page" class="py-20 bg-white border-t border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Coluna Esquerda: Informações da Landing Page -->
+                <div class="lg:col-span-7 space-y-6">
+                    <span class="inline-flex items-center gap-1.5 bg-secondary/10 text-secondary text-xs font-bold uppercase tracking-widest px-3.5 py-1.5 rounded-full">
+                        <i class="fa-solid fa-laptop-code text-secondary"></i> Presença Online Essencial
+                    </span>
+                    
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-primary leading-tight">
+                        Sua empresa visível na internet, facilitando a busca do cliente.
+                    </h2>
+                    
+                    <h3 class="text-xl sm:text-2xl font-bold text-secondary">
+                        Criação de Landing Page (um site enxuto e direto).
+                    </h3>
+                    
+                    <p class="text-slate-600 text-base sm:text-lg leading-relaxed">
+                        Uma vitrine digital de página única, desenvolvida especialmente para carregar rápido e ir direto ao ponto.
+                    </p>
+
+                    <!-- Lista de tópicos com os itens solicitados -->
+                    <ul class="space-y-4 pt-2">
+                        <li class="flex items-center gap-3 text-slate-700 font-medium">
+                            <span class="flex items-center justify-center w-6 h-6 rounded-full bg-emerald-50 text-emerald-600 flex-shrink-0">
+                                <i class="fa-solid fa-circle-check text-xs"></i>
+                            </span>
+                            <span>apresentação clara dos serviços</span>
+                        </li>
+                        <li class="flex items-center gap-3 text-slate-700 font-medium">
+                            <span class="flex items-center justify-center w-6 h-6 rounded-full bg-emerald-50 text-emerald-600 flex-shrink-0">
+                                <i class="fa-solid fa-camera text-xs"></i>
+                            </span>
+                            <span>fotos reais</span>
+                        </li>
+                        <li class="flex items-center gap-3 text-slate-700 font-medium">
+                            <span class="flex items-center justify-center w-6 h-6 rounded-full bg-emerald-50 text-emerald-600 flex-shrink-0">
+                                <i class="fa-solid fa-star text-xs"></i>
+                            </span>
+                            <span>avaliações de clientes</span>
+                        </li>
+                        <li class="flex items-center gap-3 text-slate-700 font-medium">
+                            <span class="flex items-center justify-center w-6 h-6 rounded-full bg-emerald-50 text-emerald-600 flex-shrink-0">
+                                <i class="fa-solid fa-location-dot text-xs"></i>
+                            </span>
+                            <span>localização e horários de atendimento</span>
+                        </li>
+                        <li class="flex items-center gap-3 text-slate-700 font-medium">
+                            <span class="flex items-center justify-center w-6 h-6 rounded-full bg-emerald-50 text-emerald-600 flex-shrink-0">
+                                <i class="fa-solid fa-comment-dots text-xs"></i>
+                            </span>
+                            <span>um botão de contato rápido que leva direto para o seu WhatsApp.</span>
+                        </li>
+                    </ul>
+
+                    <!-- Botão de Ação Direto para WhatsApp -->
+                    <div class="pt-4">
+                        <a href="https://wa.me/5500000000000?text=Olá! Gostaria de saber mais sobre a Landing Page da Web Visível" target="_blank" 
+                           class="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-6 py-3.5 rounded-xl transition-all shadow-md shadow-emerald-600/10 hover:-translate-y-0.5">
+                            <i class="fa-brands fa-whatsapp text-lg"></i> Falar Direto no WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Coluna Direita: Representação Visual de uma Landing Page no Celular/Navegador -->
+                <div class="lg:col-span-5 relative">
+                    <div class="absolute -inset-1 bg-gradient-to-tr from-secondary/30 to-accent/20 rounded-2xl blur-xl opacity-30"></div>
+                    
+                    <div class="relative bg-white border border-slate-100 rounded-2xl shadow-xl overflow-hidden p-3 sm:p-5">
+                        
+                        <!-- Simulação de Navegador Web / Visão Mobile da Landing Page -->
+                        <div class="bg-slate-50 rounded-xl border border-slate-200 overflow-hidden text-xs">
+                            <div class="bg-white border-b border-slate-200 px-3 py-2.5 flex items-center gap-1.5">
+                                <span class="w-2.5 h-2.5 rounded-full bg-red-400"></span>
+                                <span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>
+                                <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+                                <span class="text-[10px] text-slate-400 bg-slate-100 px-3 py-0.5 rounded-full ml-2 w-full max-w-[220px] truncate">
+                                    suaempresa.com.br/landing-page
+                                </span>
+                            </div>
+                            
+                            <!-- Conteúdo Ilustrado do Site Enxuto -->
+                            <div class="p-4 space-y-3.5 bg-white text-left">
+                                <div class="flex justify-between items-center border-b border-slate-100 pb-2">
+                                    <div class="font-bold text-xs text-primary">Sua Empresa</div>
+                                    <span class="text-[9px] bg-emerald-50 text-emerald-600 font-bold px-2 py-0.5 rounded-full">Aberto agora</span>
+                                </div>
+                                
+                                <div class="space-y-2">
+                                    <div class="text-xs font-bold text-primary">Seus Serviços & Soluções</div>
+                                    <p class="text-[10px] text-slate-500 leading-relaxed">Apresentação clara, fotos reais do espaço, avaliações, localização e horários de atendimento.</p>
+                                </div>
+                                
+                                <!-- Simulação de Cards da Página Única -->
+                                <div class="grid grid-cols-2 gap-2">
+                                    <div class="p-2 bg-slate-50 rounded border border-slate-100">
+                                        <div class="font-bold text-[9px] text-primary">✔ Atendimento Rápido</div>
+                                        <p class="text-[8px] text-slate-400">Direto via WhatsApp</p>
+                                    </div>
+                                    <div class="p-2 bg-slate-50 rounded border border-slate-100">
+                                        <div class="font-bold text-[9px] text-primary">📍 Localização Fácil</div>
+                                        <p class="text-[8px] text-slate-400">Pronto para o GPS</p>
+                                    </div>
+                                </div>
+                                
+                                <!-- Botão Flutuante de WhatsApp Simulado -->
+                                <div class="bg-emerald-600 text-white p-2.5 rounded-lg text-center font-bold text-[10px] flex items-center justify-center gap-1.5 shadow-sm">
+                                    <i class="fa-brands fa-whatsapp text-xs"></i> Chamar no WhatsApp
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -512,6 +625,7 @@
                     <h4 class="font-bold text-white mb-3">Links Rápidos</h4>
                     <ul class="space-y-2 text-xs">
                         <li><a href="#como-funciona" class="hover:text-accent">Como Funciona</a></li>
+                        <li><a href="#landing-page" class="hover:text-accent">Landing Page</a></li>
                         <li><a href="#gestao-google" class="hover:text-accent">Gestor Google</a></li>
                         <li><a href="#servicos" class="hover:text-accent">Serviços</a></li>
                         <li><a href="#faq" class="hover:text-accent">Dúvidas Frequentes</a></li>
@@ -555,8 +669,17 @@
         const btn = document.getElementById('menu-toggle');
         const menu = document.getElementById('mobile-menu');
 
+        // Abrir/Fechar menu mobile
         btn.addEventListener('click', () => {
             menu.classList.toggle('hidden');
+        });
+
+        // Fechar menu mobile automaticamente ao clicar em qualquer link
+        const mobileLinks = menu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
         });
     </script>
 </body>
