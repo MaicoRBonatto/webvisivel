@@ -17,7 +17,7 @@
                     colors: {
                         primary: '#0B1938',       /* Azul Escuro Principal */
                         secondary: '#1D59F2',     /* Azul Royal para Destaques */
-                        accent: '#FF8C00',        /* Laranja para Chamadas de Ação */
+                        accent: '#FF8C00',        /* Laranja para Detalhes e Chamadas */
                         accentHover: '#E07B00',   /* Laranja mais escuro ao passar o mouse */
                     }
                 }
@@ -28,19 +28,143 @@
     <!-- FONT AWESOME (Biblioteca de ícones visuais) -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
-    <!-- GOOGLE FONTS (Fonte Inter, moderna, profissional e legível) -->
+    <!-- GOOGLE FONTS (Fonte Inter, moderna e limpa) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     
+    <!-- ESTILOS ESPECÍFICOS: BOTÃO FLUTUANTE DO WHATSAPP E BANNER DE COOKIES -->
     <style>
         body {
             font-family: 'Inter', sans-serif;
             scroll-behavior: smooth;
         }
+
+        /* Botão flutuante do WhatsApp adaptado com as cores da Web Visível */
+        .whatsapp-float {
+            position: fixed;
+            right: 18px;
+            bottom: 18px;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #1D59F2, #0B1938); /* Cores da Web Visível */
+            border: 2px solid #FF8C00; /* Detalhe laranja da marca */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 14px rgba(0,0,0,.3);
+            z-index: 999;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .whatsapp-float:hover {
+            transform: scale(1.08);
+            box-shadow: 0 6px 20px rgba(29, 89, 242, 0.4);
+        }
+        .whatsapp-float svg, .whatsapp-float i {
+            width: 30px;
+            height: 30px;
+            color: #ffffff;
+            font-size: 28px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Banner de Cookies na parte inferior */
+        .cookie-banner {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: #ffffff;
+            box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.1);
+            z-index: 1000;
+            padding: 16px 24px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            border-top: 1px solid #e2e8f0;
+            font-size: 14px;
+        }
+        @media (min-width: 768px) {
+            .cookie-banner {
+                flex-direction: row;
+                align-items: center;
+                justify-content: space-between;
+                padding: 16px 40px;
+            }
+        }
+        .cookie-copy p {
+            color: #64748b;
+            font-size: 13px;
+            margin-top: 2px;
+        }
+        .cookie-actions {
+            display: flex;
+            gap: 12px;
+        }
+        .cookie-actions button {
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 13px;
+            transition: all 0.2s ease;
+        }
+        .cookie-actions button:not(.accept) {
+            background: #f1f5f9;
+            color: #475569;
+            border: 1px solid #cbd5e1;
+        }
+        .cookie-actions button:not(.accept):hover {
+            background: #e2e8f0;
+        }
+        .cookie-actions button.accept {
+            background: #1D59F2;
+            color: #ffffff;
+        }
+        .cookie-actions button.accept:hover {
+            background: #1545bf;
+        }
+
+        /* Informações e Rodapé específico solicitado */
+        .privacy-note {
+            font-size: 12px;
+            color: #94a3b8;
+            line-height: 1.6;
+            margin-top: 24px;
+            padding-top: 16px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .copyright {
+            font-size: 12px;
+            color: #64748b;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+            margin-top: 16px;
+        }
+        @media (min-width: 640px) {
+            .copyright {
+                flex-direction: row;
+                justify-content: space-between;
+            }
+        }
     </style>
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased">
+
+    <!-- ==========================================
+         BOTÃO FLUTUANTE DO WHATSAPP (CORES DA WEB VISÍVEL)
+         ========================================== -->
+    <a href="https://wa.me/5500000000000?text=Olá! Vim pelo site da Web Visível e gostaria de atrair mais clientes." 
+       target="_blank" 
+       class="whatsapp-float" 
+       aria-label="Falar pelo WhatsApp">
+        <svg viewBox="0 0 448 512" fill="currentColor">
+            <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7 .9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/>
+        </svg>
+    </a>
 
     <!-- ==========================================
          CABEÇALHO / MENU DE NAVEGAÇÃO
@@ -70,15 +194,7 @@
                 <a href="#faq" class="hover:text-secondary transition-colors">Dúvidas</a>
             </nav>
 
-            <!-- Botão de Ação do Cabeçalho (WhatsApp) -->
-            <div class="hidden md:flex items-center gap-4">
-                <a href="https://wa.me/5500000000000?text=Olá! Gostaria de atrair mais clientes com a Web Visível" target="_blank" 
-                   class="bg-accent hover:bg-accentHover text-white px-5 py-2.5 rounded-lg font-bold text-sm shadow-md shadow-accent/20 transition-all hover:-translate-y-0.5 flex items-center gap-2">
-                    Quero Mais Clientes <i class="fa-solid fa-arrow-right text-xs"></i>
-                </a>
-            </div>
-
-            <!-- Botão de Menu para Celular (Hambúrguer) -->
+            <!-- Menu Celular (Hambúrguer) -->
             <button id="menu-toggle" class="md:hidden text-primary text-2xl focus:outline-none p-2">
                 <i class="fa-solid fa-bars"></i>
             </button>
@@ -91,10 +207,6 @@
             <a href="#gestao-google" class="block py-2 hover:text-secondary">Gestor Google</a>
             <a href="#servicos" class="block py-2 hover:text-secondary">Soluções</a>
             <a href="#faq" class="block py-2 hover:text-secondary">Dúvidas</a>
-            <a href="https://wa.me/5500000000000?text=Olá! Gostaria de atrair mais clientes" target="_blank" 
-               class="block text-center bg-accent text-white py-3 rounded-lg font-bold">
-                Quero Mais Clientes
-            </a>
         </div>
     </header>
 
@@ -230,17 +342,9 @@
                             <span>um botão de contato rápido que leva direto para o seu WhatsApp.</span>
                         </li>
                     </ul>
-
-                    <!-- Botão de Ação Direto para WhatsApp -->
-                    <div class="pt-4">
-                        <a href="https://wa.me/5500000000000?text=Olá! Gostaria de saber mais sobre a Landing Page da Web Visível" target="_blank" 
-                           class="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-6 py-3.5 rounded-xl transition-all shadow-md shadow-emerald-600/10 hover:-translate-y-0.5">
-                            <i class="fa-brands fa-whatsapp text-lg"></i> Falar Direto no WhatsApp
-                        </a>
-                    </div>
                 </div>
 
-                <!-- Coluna Direita: Representação Visual de uma Landing Page no Celular/Navegador -->
+                <!-- Coluna Direita: Representação Visual da Landing Page no Celular/Navegador -->
                 <div class="lg:col-span-5 relative">
                     <div class="absolute -inset-1 bg-gradient-to-tr from-secondary/30 to-accent/20 rounded-2xl blur-xl opacity-30"></div>
                     
@@ -281,7 +385,7 @@
                                     </div>
                                 </div>
                                 
-                                <!-- Botão Flutuante de WhatsApp Simulado -->
+                                <!-- Demonstração da ação de contato -->
                                 <div class="bg-emerald-600 text-white p-2.5 rounded-lg text-center font-bold text-[10px] flex items-center justify-center gap-1.5 shadow-sm">
                                     <i class="fa-brands fa-whatsapp text-xs"></i> Chamar no WhatsApp
                                 </div>
@@ -397,7 +501,7 @@
                     </div>
                 </div>
 
-                <!-- Caixa CTA interna da seção -->
+                <!-- Caixa interna da seção -->
                 <div class="bg-gradient-to-br from-primary to-slate-900 text-white p-7 rounded-2xl border border-slate-800 shadow-lg flex flex-col justify-between">
                     <div>
                         <h3 class="text-lg font-extrabold text-white mb-2">Quer assumir o controle do seu perfil no Google?</h3>
@@ -405,11 +509,8 @@
                             Nós da Web Visível configuramos, reivindicamos e otimizamos o seu perfil para você aproveitar esses benefícios.
                         </p>
                     </div>
-                    <div class="mt-6">
-                        <a href="https://wa.me/5500000000000?text=Olá! Quero otimizar e gerenciar o perfil da minha empresa no Google com a Web Visível." target="_blank" 
-                           class="w-full text-center block bg-accent hover:bg-accentHover text-white text-sm font-bold py-3 px-4 rounded-xl shadow-md transition-all">
-                            Quero Ser Gestor no Google <i class="fa-solid fa-arrow-right text-xs ml-1"></i>
-                        </a>
+                    <div class="mt-6 text-slate-400 text-xs font-semibold">
+                        <i class="fa-solid fa-arrow-pointer mr-1 text-accent"></i> Utilize o botão flutuante para falar conosco
                     </div>
                 </div>
             </div>
@@ -487,12 +588,6 @@
                         <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-emerald-500"></i> SEO & Google Meu Negócio (Busca Local)</li>
                         <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-emerald-500"></i> Textos Persuasivos Focados em Conversão</li>
                     </ul>
-                    <div class="pt-2">
-                        <a href="https://wa.me/5500000000000?text=Quero um diagnóstico das minhas vendas no Google" target="_blank" 
-                           class="inline-flex items-center gap-2 bg-accent hover:bg-accentHover text-white font-bold px-6 py-3.5 rounded-xl transition-all shadow-md">
-                            Quero Diagnóstico Gratuito <i class="fa-solid fa-phone"></i>
-                        </a>
-                    </div>
                 </div>
 
                 <!-- Lado Direito: Cards com Detalhamento dos Serviços -->
@@ -592,19 +687,13 @@
                 Chega de depender de indicações ou de ficar invisível no Google.
             </h2>
             <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto">
-                Fale com um de nossos especialistas e descubra como podemos criar uma máquina de orçamentos diários para sua empresa.
+                Fale conosco diretamente pelo botão de WhatsApp flutuante no canto da tela e descubra como podemos criar uma máquina de orçamentos diários para sua empresa.
             </p>
-            <div class="pt-4">
-                <a href="https://wa.me/5500000000000?text=Quero falar com um especialista sobre as soluções da Web Visível" target="_blank" 
-                   class="inline-flex items-center gap-2 bg-accent hover:bg-accentHover text-white text-lg font-bold px-8 py-4 rounded-xl shadow-lg shadow-accent/30 transition-all hover:-translate-y-0.5">
-                    Quero Atrair Mais Clientes Agora <i class="fa-solid fa-arrow-right"></i>
-                </a>
-            </div>
         </div>
     </section>
 
     <!-- ==========================================
-         RODAPÉ (Footer)
+         RODAPÉ (Footer com Aviso de Privacidade e Copyright)
          ========================================== -->
     <footer class="bg-primary border-t border-white/5 py-12 text-slate-400 text-sm">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -642,7 +731,7 @@
                     </ul>
                 </div>
 
-                <!-- Selo de Especialidade -->
+                <!-- Especialização -->
                 <div>
                     <h4 class="font-bold text-white mb-3">Especialização</h4>
                     <span class="inline-block bg-white/5 border border-white/10 rounded px-3 py-1.5 text-[10px] font-bold text-amber-400 uppercase tracking-wider">
@@ -651,35 +740,74 @@
                 </div>
             </div>
 
-            <!-- Direitos Autorais e Políticas -->
-            <div class="border-t border-white/5 pt-8 text-center text-xs text-slate-500 flex flex-col sm:flex-row justify-between items-center gap-4">
-                <p>&copy; 2026 Web Visível — Visibilidade que gera negócios. Todos os direitos reservados.</p>
-                <div class="flex gap-4">
-                    <a href="#" class="hover:text-white">Termos de Uso</a>
-                    <a href="#" class="hover:text-white">Política de Privacidade</a>
-                </div>
+            <!-- Pequeno informe sobre política de privacidade solicitado -->
+            <div id="politica-privacidade" class="privacy-note">
+                Política de privacidade: os dados preenchidos no formulário são usados para preparar uma mensagem para seu atendimento pelo WhatsApp. Este formulário não envia dados para um servidor. Se ferramentas de análise forem adicionadas, atualize esta política e só ative cookies opcionais após consentimento.
+            </div>
+
+            <!-- Direitos autorais solicitados -->
+            <div class="copyright">
+                <span>© <span id="year"></span> Web Visível. Todos os direitos reservados.</span>
+                <span>Visibilidade que gera negócios.</span>
             </div>
         </div>
     </footer>
 
     <!-- ==========================================
-         SCRIPT JAVASCRIPT (Menu Responsivo para Celular)
+         BANNER DE COOKIES (Preferências de Cookies)
+         ========================================== -->
+    <div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Preferências de cookies">
+        <div class="cookie-copy">
+            <strong>Privacidade e cookies</strong>
+            <p>Usamos recursos essenciais para o site funcionar. Cookies de análise só devem ser usados com sua autorização. Leia nossa <a href="#politica-privacidade" style="text-decoration:underline;font-weight:700">política de privacidade</a>.</p>
+        </div>
+        <div class="cookie-actions">
+            <button type="button" id="rejectCookies">Só essenciais</button>
+            <button type="button" class="accept" id="acceptCookies">Aceitar cookies</button>
+        </div>
+    </div>
+
+    <!-- ==========================================
+         SCRIPTS JAVASCRIPT
          ========================================== -->
     <script>
+        // Ano dinâmico no rodapé
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Menu Responsivo para Celular
         const btn = document.getElementById('menu-toggle');
         const menu = document.getElementById('mobile-menu');
 
-        // Abrir/Fechar menu mobile
         btn.addEventListener('click', () => {
             menu.classList.toggle('hidden');
         });
 
-        // Fechar menu mobile automaticamente ao clicar em qualquer link
         const mobileLinks = menu.querySelectorAll('a');
         mobileLinks.forEach(link => {
             link.addEventListener('click', () => {
                 menu.classList.add('hidden');
             });
+        });
+
+        // Banner de Cookies - Lógica de aceitar/rejeitar e guardar no localStorage
+        const cookieBanner = document.getElementById('cookieBanner');
+        const acceptBtn = document.getElementById('acceptCookies');
+        const rejectBtn = document.getElementById('rejectCookies');
+
+        // Verifica se o usuário já tomou uma decisão anterior
+        if (localStorage.getItem('cookies-consent')) {
+            cookieBanner.style.display = 'none';
+        }
+
+        // Eventos dos botões de cookies
+        acceptBtn.addEventListener('click', () => {
+            localStorage.setItem('cookies-consent', 'accepted');
+            cookieBanner.style.display = 'none';
+        });
+
+        rejectBtn.addEventListener('click', () => {
+            localStorage.setItem('cookies-consent', 'essentials-only');
+            cookieBanner.style.display = 'none';
         });
     </script>
 </body>
